@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+service-account.json
+php-backend/service-account.json
+php-backend/vendor/
+php-backend/debug.log
+.vscode/
+.idea/
